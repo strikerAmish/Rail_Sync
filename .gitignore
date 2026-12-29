@@ -11,7 +11,8 @@ __pycache__/
 .venv/
 venv/
 
-# Node
+# Node (root + sub-apps)
+node_modules/
 frontend/node_modules/
 frontend/dist/
 field-app/node_modules/
